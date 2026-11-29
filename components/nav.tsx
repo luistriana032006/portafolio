@@ -12,6 +12,7 @@ const NAV_LINKS = [
   { label: 'Research', href: '/#research' },
   { label: 'Tutoriales/Recursos', href: '/tutoriales' },
   { label: 'Logros', href: '/#logros' },
+  { label: 'Demo', href: '/#demo-video' },
   { label: 'Contacto', href: '/#contacto' },
 ]
 
