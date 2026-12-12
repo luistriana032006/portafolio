@@ -1,8 +1,10 @@
-import { ArrowUp, Linkedin } from 'lucide-react'
+import { ArrowUp, Github, Linkedin, Mail } from 'lucide-react'
 import { Magnetic } from './magnetic'
 import { Reveal, SectionLabel } from './reveal'
 import { Terminal } from './terminal'
 import { SectionWatermark } from './section-watermark'
+
+const EMAIL = 'luistriana617@gmail.com'
 
 export function Contact() {
   return (
@@ -28,17 +30,42 @@ export function Contact() {
               Estoy abierto a colaboraciones, proyectos de investigación en ML/IA, y oportunidades que
               ayuden a crecer a las entidades.
             </p>
-            <Magnetic className="inline-block">
-              <a
-                href="https://www.linkedin.com/in/luis-miguel-triana-rueda-2917202a2"
-                target="_blank"
-                rel="noopener noreferrer"
-                className="btn-shine relative overflow-hidden inline-flex items-center gap-2 border border-primary bg-primary text-primary-foreground font-sans font-semibold text-sm px-6 py-3 tracking-wide uppercase transition-shadow hover:cyan-glow"
-              >
-                <Linkedin size={14} />
-                Conectar en LinkedIn
-              </a>
-            </Magnetic>
+            <div className="flex flex-wrap gap-3">
+              <Magnetic className="inline-block">
+                <a
+                  href="https://www.linkedin.com/in/luis-miguel-triana-rueda-2917202a2"
+                  target="_blank"
+                  rel="noopener noreferrer"
+                  className="btn-shine relative overflow-hidden inline-flex items-center gap-2 border border-primary bg-primary text-primary-foreground font-sans font-semibold text-sm px-6 py-3 tracking-wide uppercase transition-shadow hover:cyan-glow"
+                >
+                  <Linkedin size={14} aria-hidden="true" />
+                  Conectar en LinkedIn
+                </a>
+              </Magnetic>
+              <Magnetic className="inline-block">
+                <a
+                  href={`mailto:${EMAIL}`}
+                  className="inline-flex items-center gap-2 border border-primary text-primary font-sans font-semibold text-sm px-6 py-3 tracking-wide uppercase transition-colors hover:bg-primary hover:text-primary-foreground"
+                >
+                  <Mail size={14} aria-hidden="true" />
+                  Escribir un correo
+                </a>
+              </Magnetic>
+              <Magnetic className="inline-block">
+                <a
+                  href="https://github.com/luistriana032006"
+                  target="_blank"
+                  rel="noopener noreferrer"
+                  className="inline-flex items-center gap-2 border border-border text-foreground font-sans font-semibold text-sm px-6 py-3 tracking-wide uppercase transition-colors hover:border-primary hover:text-primary"
+                >
+                  <Github size={14} aria-hidden="true" />
+                  Ver GitHub
+                </a>
+              </Magnetic>
+            </div>
+            <p className="mt-4 font-mono text-xs text-muted-foreground">
+              <span className="text-primary">@</span> {EMAIL}
+            </p>
             <p className="mt-6 font-mono text-xs text-muted-foreground">
               <span className="text-primary">&gt;</span> o prueba la terminal{' '}
               <span className="hidden md:inline">→</span>
