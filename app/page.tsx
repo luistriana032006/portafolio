@@ -5,6 +5,7 @@ import { Skills } from '@/components/skills'
 import { Projects } from '@/components/projects'
 import { Research } from '@/components/research'
 import { Timeline } from '@/components/timeline'
+import { DemoVideo } from '@/components/demo-video'
 import { Contact } from '@/components/contact'
 import { MascotGuide } from '@/components/mascot-guide'
 
@@ -18,6 +19,7 @@ export default function Page() {
       <Projects />
       <Research />
       <Timeline />
+      <DemoVideo />
       <Contact />
       <MascotGuide />
     </main>
